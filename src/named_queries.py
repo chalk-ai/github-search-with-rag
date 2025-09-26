@@ -1,6 +1,6 @@
 from chalk.queries.named_query import NamedQuery
 
-from .github_feature_set import GithubProject
+from src.models import GithubProject
 
 NamedQuery(
     name="github_project",
